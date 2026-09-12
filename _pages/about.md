@@ -24,11 +24,11 @@ I am a Research Associate at the University of Tübingen, working with [Dr. Thom
 <li><strong>February 2026:</strong> Co-led two-day hands-on workshop on normative modeling at Friedrich-Schiller-University Jena, presenting custom-developed GAMLSS Python package (<a href="https://nbviewer.org/github/nsharma3150/nsharma3150.github.io/blob/master/files/Normative_Modeling_Tutorial_8th_Feb_2026_Jena.ipynb">tutorial notebook</a>)</li>
 <li><strong>January 2026:</strong> Extended benchmarking work (<a href="https://arxiv.org/abs/2506.07658">preprint</a>) submitted to TMLR</li>
 <li><strong>December 2025:</strong> Abstract submitted to OHBM 2026 on normative modeling for neuroimaging</li>
-<li><strong>August 2025:</strong> Started supervising PhD student Jijia Xing on extending the benchmarking framework to medical and mental health domains</li>
+<li><strong>August 2025:</strong> Began collaborating with PhD student Jijia Xing on extending the benchmarking framework to medical and mental health domains</li>
 <li><strong>June 2025:</strong> New preprint released: "<a href="https://arxiv.org/abs/2506.07658">Beyond Benchmarks: A Novel Framework for Domain-Specific LLM Evaluation and Knowledge Mapping</a>" on arXiv</li>
 <li><strong>April 2025:</strong> Paper "<a href="https://openreview.net/forum?id=aKjJoEVKgO">Investigating Continual Pretraining in Large Language Models</a>" accepted at TMLR</li>
 <li><strong>April 2025:</strong> Started Research Associate position at University of Tübingen under <a href="https://thomaswolfers.com/">Dr. Thomas Wolfers</a> and <a href="https://cagatayyildiz.github.io/">Dr. Çağatay Yıldız</a></li>
-<li><strong>March 2025:</strong> Received Master's degree in Neural Information Processing (grade: 1.17), University of Tübingen; thesis: "Mechanistic Understanding of Factual Knowledge in LLMs" at <a href="https://bethgelab.org/">Bethge Lab</a></li>
+<li><strong>March 2025:</strong> Received Master's degree in Neural Information Processing (grade: 1.17, where 1.0 is the highest), University of Tübingen; thesis: "Mechanistic Understanding of Factual Knowledge in LLMs" at <a href="https://bethgelab.org/">Bethge Lab</a></li>
 <li><strong>2024:</strong> Awarded Deutschlandstipendium scholarship for outstanding academic achievements</li>
 <li><strong>November 2023:</strong> Best Presentation Award for essay rotation "Large Language Models and Psychotherapy: Bridging the Gap with Mechanistic Interpretability" from Graduate Training Centre of Neuroscience, Tübingen</li>
 <li><strong>2022:</strong> Graduated with Department Gold Medal and Best Bachelor Thesis Award, Physics Department, Indian Institute of Technology Roorkee</li>
@@ -64,16 +64,18 @@ This research enables practical breakthroughs in:
 
 ## 🤝 Opportunities & Collaboration
 
-I am actively seeking collaborations and am open to supervising research projects in mechanistic interpretability. 
+I am actively seeking collaborations and enjoy working closely with students on research projects in mechanistic interpretability.
 
 **Research Collaboration**: If you're working on related topics in mechanistic interpretability, circuit discovery, activation engineering, or knowledge representation in LLMs, I'd be delighted to discuss potential synergies and collaborative opportunities.
 
-**Student Supervision**: I welcome Bachelor's and Master's students for theses, rotations, and internships on topics including:
+**Working with Students**: I am glad to hear from Bachelor's and Master's students interested in theses, rotations, and internships on topics including:
 - Knowledge localization and steering vectors in language models
 - Circuit discovery and causal interventions
 - Domain adaptation and continual learning mechanisms
 - Activation engineering for model control
 - Safety-critical evaluation in specialized domains
+
+Projects of this kind are hosted in the groups of Dr. Thomas Wolfers and Dr. Çağatay Yıldız, who hold formal supervision; my role is the day-to-day research guidance.
 
 Please reach out via email at [nitinsharma3150@gmail.com](mailto:nitinsharma3150@gmail.com) to discuss how we might work together.
 
