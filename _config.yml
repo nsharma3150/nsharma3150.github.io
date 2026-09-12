@@ -20,7 +20,7 @@ repository               : "nsharma3150/nsharma3150.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "nitin.jpg"
+  avatar           : "nitin.png"
   name             : "Nitin Sharma"
   pronouns         : # example: "she/her"  
   bio              : "Mechanistic Interpretability"
