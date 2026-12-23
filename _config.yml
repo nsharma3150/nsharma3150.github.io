@@ -23,9 +23,9 @@ author:
   avatar           : "nitin.png"
   name             : "Nitin Sharma"
   pronouns         : # example: "she/her"  
-  bio              : "Mechanistic Interpretability"
-  location         : "Tuebingen, Germany"
-  employer         : "AI Center, Tuebingen"
+  bio              : "PhD Researcher | LLM Interpretability and Evaluation"
+  location         : "Jena, Germany"
+  employer         : "University of Jena"
   uri              : # URL
   email            : "nitinsharma3150@gmail.com" 
 
@@ -33,7 +33,7 @@ author:
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=8ireNFkAAAAJ&hl=en"
   impactstory      : # URL
-  orcid            : #"http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0000-0003-1995-0551"
   semantic         : # URL
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL

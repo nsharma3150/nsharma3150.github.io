@@ -64,6 +64,16 @@ author_profile: true
     </div>
   </a>
 
+  <a class="tutorial-card" href="https://normgamlss.github.io/NormGAMLSS/" target="_blank">
+    <h3>📦 NormGAMLSS Documentation</h3>
+    <p>Installation, quick start, and step-by-step notebooks: preparing data, fitting models, centile curves, Z-scores, model comparison, and transfer to new sites.</p>
+    <div class="tags">
+      <span class="tag">Normative modeling</span>
+      <span class="tag">GAMLSS</span>
+      <span class="tag">Python</span>
+    </div>
+  </a>
+
   <!-- COPY THE BLOCK ABOVE TO ADD A NEW TUTORIAL -->
 
 </div>
