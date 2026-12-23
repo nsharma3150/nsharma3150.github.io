@@ -9,16 +9,24 @@ redirect_from:
 
 ## 🔍 Research Focus: Understanding the Inner Workings of LLMs
 
-I am a Research Associate at the University of Tübingen, working with [Dr. Thomas Wolfers](https://thomaswolfers.com/) and [Dr. Çağatay Yıldız](https://cagatayyildiz.github.io/) on the mechanistic interpretability of large language models. My research centers on developing novel approaches to understand how these complex systems acquire, represent, and access knowledge.
+I am a PhD researcher at the [Laboratory for Mental Health Mapping](https://mhm-lab.github.io/), Friedrich Schiller University Jena, supervised by [Prof. Thomas Wolfers](https://thomaswolfers.com/) and [Dr. Çağatay Yıldız](https://cagatayyildiz.github.io/). My PhD topic is "Interpretability and Evaluation of Large Language Models: Towards Reliable AI in Complex Domains." I study how language models acquire, represent, and access knowledge, and how to measure what they know in fields such as medicine. I also develop [NormGAMLSS](https://normgamlss.github.io/), an open-source Python package for normative modeling.
 
 ## 📰 Recent News
 
 <div class="news-box" style="max-height: 420px; overflow-y: auto; padding-right: 8px;">
 <ul>
-<li><strong>June 2026:</strong> Presenting oral talk and poster (#2032, Wed–Thu) at <a href="https://www.humanbrainmapping.org/OHBM2026/">OHBM 2026</a> Annual Meeting (Bordeaux, France); oral in "Modeling and Analysis of Multimodal Data" session on June 17, 3:45–5:00 PM (Palais 2 l'Atlantique, Room E) on "Transferable and Conditional Norms: Profiling Cortico-Subcortical Individual-level Variation"</li>
-<li><strong>June 2026:</strong> Co-authored paper "Lamellar Normative Modelling of the Hippocampus Across the Human Lifespan" submitted to <em>Nature Communications</em></li>
-<li><strong>May 2026:</strong> Submitted short paper "<a href="https://openreview.net/forum?id=2A1D7T3zSe">Multiple-Choice Completion: A Format-Sensitive Failure Mode of Cloze-Style LLM Evaluation</a>" to ARR May 2026 (EMNLP track); exposes a format-sensitive failure mode where prompt phrasing alone shifts downstream accuracy by several points</li>
-<li><strong>May 2026:</strong> Submitted paper "<a href="https://openreview.net/forum?id=omkNoIbFh7">Where You Steer Depends on What You Steer: Component Selection Across Steering Axes in LLMs</a>" to Mech Interp Workshop at ICML 2026; establishes that component choice is axis-dependent: MLP-output steering dominates for factual axes, attention for behavioral axes</li>
+<li><strong>March 2027 (upcoming):</strong> Speaking at CZSconnect / Life Science Technologies 2027 in Stuttgart on March 4, with Prof. Thomas Wolfers and Dr. Yanwu Yang; our session is "Same Diagnosis, Different Brains: Can AI Personalize Brain Health?"</li>
+<li><strong>March 2027 (upcoming):</strong> Attending the <a href="https://www.ecnp.eu/meetings/new-frontiers-meeting/">ECNP New Frontiers Meeting 2027</a> on AI in mental health (Nice, France, March 21–22)</li>
+<li><strong>December 2026:</strong> Submitted "<a href="https://arxiv.org/abs/2610.21660">Conditional brain charts trace prognostic cortical deviation in mild cognitive impairment to medial temporal atrophy</a>" to <em>Nature Aging</em>; the updated preprint is on arXiv</li>
+<li><strong>December 2026:</strong> NormGAMLSS is public: <code>pip install normgamlss</code> (<a href="https://normgamlss.github.io/">website</a>, <a href="https://github.com/NormGAMLSS/NormGAMLSS">GitHub</a>, <a href="https://pypi.org/project/normgamlss/">PyPI</a>)</li>
+<li><strong>December 2026:</strong> Co-authored paper "Charting normative brain dynamics across the human lifespan" accepted at <em>Nature Neuroscience</em> (<a href="https://doi.org/10.64898/2026.03.06.710057">preprint</a>)</li>
+<li><strong>November 2026:</strong> Taught a full-day hands-on seminar on normative modeling at Friedrich Schiller University Jena (November 15), part of the course "Parsing Individual Differences in Brain Disorders"</li>
+<li><strong>November 2026:</strong> Started my PhD at Friedrich Schiller University Jena with <a href="https://thomaswolfers.com/">Prof. Thomas Wolfers</a> and <a href="https://cagatayyildiz.github.io/">Dr. Çağatay Yıldız</a></li>
+<li><strong>October 2026:</strong> First version of our conditional brain charts paper, which introduces NormGAMLSS, posted on <a href="https://arxiv.org/abs/2610.21660">arXiv</a></li>
+<li><strong>June 2026:</strong> Gave an oral talk and presented a poster (#2032) at <a href="https://www.humanbrainmapping.org/OHBM2026/">OHBM 2026</a> Annual Meeting (Bordeaux, France); the talk was in the "Modeling and Analysis of Multimodal Data" session on June 17, on "Transferable and Conditional Norms: Profiling Cortico-Subcortical Individual-level Variation"</li>
+<li><strong>June 2026:</strong> Co-authored paper "<a href="https://doi.org/10.64898/2026.05.02.722431">Lamellar Normative Modelling of the Hippocampus Across the Human Lifespan</a>" submitted to <em>Nature Communications</em></li>
+<li><strong>May 2026:</strong> Finished the first version of "Multiple-Choice Completion: A Format-Sensitive Failure Mode of Cloze-Style LLM Evaluation" (now in revision); exposes a format-sensitive failure mode where prompt phrasing alone shifts downstream accuracy by several points</li>
+<li><strong>May 2026:</strong> Finished the first version of "Where You Steer Depends on What You Steer: Component Selection Across Steering Axes in LLMs" (now in revision); shows that the best component to steer depends on the axis: MLP output for factual axes, attention output on average for toxicity</li>
 <li><strong>March 2026:</strong> Abstract accepted for both Poster and Oral presentation at <a href="https://www.humanbrainmapping.org/OHBM2026/">OHBM 2026</a> (Bordeaux, France, June 14–18); oral talk in the "Modeling and Analysis of Multimodal Data" session on "Transferable and Conditional Norms: Profiling Cortico-Subcortical Individual-level Variation"</li>
 <li><strong>March 2026:</strong> Co-authored paper "<a href="https://doi.org/10.64898/2026.03.06.710057">A normative reference for large-scale human brain dynamics across the lifespan</a>" submitted to <em>Nature Neuroscience</em></li>
 <li><strong>February 2026:</strong> Co-led two-day hands-on workshop on normative modeling at Friedrich-Schiller-University Jena, presenting custom-developed GAMLSS Python package (<a href="https://nbviewer.org/github/nsharma3150/nsharma3150.github.io/blob/master/files/Normative_Modeling_Tutorial_8th_Feb_2026_Jena.ipynb">tutorial notebook</a>)</li>
@@ -37,11 +45,15 @@ I am a Research Associate at the University of Tübingen, working with [Dr. Thom
 
 ## 🧪 Current Research
 
-My work focuses on two complementary areas:
+My work covers four connected areas:
 
-**Steering Vectors for Knowledge Access**: Developing activation engineering techniques using tuned lens, logit lens, causal tracing, and activation patching to localize domain-specific knowledge representations across model layers. Recent work (submitted to Mech Interp Workshop, ICML 2026) systematically compares residual stream, MLP output, and attention output components across all layers of three 7–9B models, finding that MLP-output steering dominates for factual axes (45% mean rank improvement) while attention outperforms MLP for behavioral axes such as toxicity—establishing component choice as a meaningful, axis-dependent design decision.
+**Steering Vectors for Knowledge Access**: Developing activation engineering techniques using tuned lens, logit lens, causal tracing, and activation patching to localize domain-specific knowledge representations across model layers. Recent work (manuscript in revision) compares residual stream, MLP output, and attention output across all layers of three 7–9B models. MLP-output steering works best for factual axes (45% mean rank improvement, against 21% for the residual stream), while attention output gives the largest average gain for toxicity.
 
-**Domain-Specific LLM Evaluation**: Created a deterministic pipeline for contamination-free benchmark generation from raw corpora, tested on large-scale datasets (arXiv: 1.56M documents, M2D2: 8.5B tokens). Recent work (submitted to ARR May 2026/EMNLP) exposes a format-sensitive failure mode of cloze-style evaluation—MCQ completion—where prompt phrasing alone shifts downstream accuracy by several points and the effect is strongest on medical questions and newer models. Currently extending this framework to medical and mental health domains with focus on safety-critical evaluation and data contamination effects.
+**Domain-Specific LLM Evaluation**: Created a deterministic pipeline for contamination-free benchmark generation from raw corpora, tested on large-scale datasets (arXiv: 1.56M documents, M2D2: 8.5B tokens). Recent work (manuscript in revision) describes MCQ completion, a failure mode of cloze-style evaluation in which a model invents a multiple-choice option list instead of answering; it is strongest on medical questions. With Jijia Xing, I am extending the framework to medical and mental health domains, with a focus on safety-critical evaluation and data contamination.
+
+**Multilingual Knowledge Updating**: With [Fırat Öncel](https://mila.quebec/en/directory/firat-oncel) (Concordia University and Mila), I study what happens when a language model keeps training on recent news in different languages: whether a fact learned in one language can be used in another, and which general abilities are lost along the way.
+
+**Normative Modeling**: I build [NormGAMLSS](https://normgamlss.github.io/), which fits the full distribution of a brain measure across age, sex, and site, and scores each person against that reference. It can be adapted to a new scanner from a small local sample, without retraining. Our [conditional brain charts](https://arxiv.org/abs/2610.21660) use it in 21,351 healthy individuals from 216 sites.
 
 ## 💡 Research Philosophy
 
@@ -51,7 +63,8 @@ Following Richard Feynman's principle "What I cannot create, I do not understand
 
 - **Domain-Specific Evaluation**: Created deterministic pipelines for contamination-free LLM evaluation using large-scale datasets (arXiv: 1.56M documents, M2D2: 8.5B tokens); identified MCQ completion as a format-sensitive failure mode that shifts accuracy by several points depending on prompt phrasing alone
 - **Continual Learning**: Investigated how model size affects knowledge acquisition and retention during continual pretraining across diverse domains (TMLR, 55+ citations)
-- **Activation Engineering**: Established that optimal steering component is axis-dependent—MLP-output achieves 45% mean rank improvement on factual axes with global token injection; attention dominates for behavioral axes such as toxicity (submitted, ICML 2026 Mech Interp Workshop)
+- **Activation Engineering**: Showed that the best component to steer depends on the axis: MLP output gives a 45% mean rank improvement on factual axes with global token injection, while attention output gives the largest average gain for toxicity (manuscript in revision)
+- **Normative Modeling Software**: Built and released [NormGAMLSS](https://github.com/NormGAMLSS/NormGAMLSS), a Python package for normative modeling with GAMLSS, including transfer of a trained model to new sites
 - **Layer-wise Knowledge Representation**: Revealed that initial-to-mid layers are primarily responsible for attribute extraction while later layers focus on next token prediction, with implications for targeted fine-tuning and catastrophic forgetting mitigation
 
 ## 🎯 Impact & Applications
@@ -75,10 +88,10 @@ I am actively seeking collaborations and enjoy working closely with students on 
 - Activation engineering for model control
 - Safety-critical evaluation in specialized domains
 
-Projects of this kind are hosted in the groups of Dr. Thomas Wolfers and Dr. Çağatay Yıldız, who hold formal supervision; my role is the day-to-day research guidance.
+Projects of this kind are hosted in the groups of Prof. Thomas Wolfers and Dr. Çağatay Yıldız, who hold formal supervision; my role is the day-to-day research guidance.
 
 Please reach out via email at [nitinsharma3150@gmail.com](mailto:nitinsharma3150@gmail.com) to discuss how we might work together.
 
 ---
 
-*Research conducted at the [Bethge Lab](https://bethgelab.org/), [Vernade Lab](https://www.cvernade.com/), and in collaboration with the [Mental Health Mapping Lab](https://mhm-lab.github.io/), University of Tübingen.*
+*Research conducted at the [Laboratory for Mental Health Mapping](https://mhm-lab.github.io/), Friedrich Schiller University Jena, and previously at the [Bethge Lab](https://bethgelab.org/) and [Vernade Lab](https://www.cvernade.com/), University of Tübingen.*
