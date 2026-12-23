@@ -92,7 +92,7 @@ I am actively seeking collaborations and enjoy working closely with students on 
 
 Projects of this kind are hosted in the groups of Prof. Thomas Wolfers and Dr. Çağatay Yıldız, who hold formal supervision; my role is the day-to-day research guidance.
 
-Please reach out via email at [nitinsharma3150@gmail.com](mailto:nitinsharma3150@gmail.com) to discuss how we might work together.
+Please reach out via [email](mailto:nitinsharma3150@gmail.com) to discuss how we might work together.
 
 ---
 

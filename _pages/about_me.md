@@ -49,6 +49,6 @@ When I'm not delving into neural networks, you'll find me on the beach volleybal
 
 I am passionate about advancing the field of interpretable AI and am always excited to discuss research, potential collaborations, or the fascinating world of mechanistic interpretability. Whether you're interested in knowledge representation in LLMs, activation engineering, circuit discovery, or the intersection of AI and neuroscience, I would be delighted to connect.
 
-If my work interests you—whether for collaboration, student projects, or simply to discuss ideas—feel free to reach out at [nitinsharma3150@gmail.com](mailto:nitinsharma3150@gmail.com). I'm also always up for a chat about volleyball and bouldering!
+If my work interests you—whether for collaboration, student projects, or simply to discuss ideas—feel free to reach out by [email](mailto:nitinsharma3150@gmail.com). I'm also always up for a chat about volleyball and bouldering!
 
 Let's explore how we might work together to push the boundaries of what we understand about these remarkable AI systems!
