@@ -17,6 +17,7 @@ I am a PhD researcher at the [Laboratory for Mental Health Mapping](https://mhm-
 <ul>
 <li><strong>March 2027 (upcoming):</strong> Speaking at CZSconnect / Life Science Technologies 2027 in Stuttgart on March 4, with Prof. Thomas Wolfers and Dr. Yanwu Yang; our session is "Same Diagnosis, Different Brains: Can AI Personalize Brain Health?"</li>
 <li><strong>March 2027 (upcoming):</strong> Attending the <a href="https://www.ecnp.eu/meetings/new-frontiers-meeting/">ECNP New Frontiers Meeting 2027</a> on AI in mental health (Nice, France, March 21–22)</li>
+<li><strong>Winter semester 2026/27:</strong> Teaching the normative modeling sessions of the course "<a href="https://mhm-lab.github.io/parsing-individual-differences/">Parsing Individual Differences in Brain Disorders</a>" at Friedrich Schiller University Jena</li>
 <li><strong>December 2026:</strong> Submitted "<a href="https://arxiv.org/abs/2610.21660">Conditional brain charts trace prognostic cortical deviation in mild cognitive impairment to medial temporal atrophy</a>" to <em>Nature Aging</em>; the updated preprint is on arXiv</li>
 <li><strong>December 2026:</strong> NormGAMLSS is public: <code>pip install normgamlss</code> (<a href="https://normgamlss.github.io/">website</a>, <a href="https://github.com/NormGAMLSS/NormGAMLSS">GitHub</a>, <a href="https://pypi.org/project/normgamlss/">PyPI</a>)</li>
 <li><strong>December 2026:</strong> Co-authored paper "Charting normative brain dynamics across the human lifespan" accepted at <em>Nature Neuroscience</em> (<a href="https://doi.org/10.64898/2026.03.06.710057">preprint</a>)</li>
@@ -29,17 +30,18 @@ I am a PhD researcher at the [Laboratory for Mental Health Mapping](https://mhm-
 <li><strong>May 2026:</strong> Finished the first version of "Where You Steer Depends on What You Steer: Component Selection Across Steering Axes in LLMs" (now in revision); shows that the best component to steer depends on the axis: MLP output for factual axes, attention output on average for toxicity</li>
 <li><strong>March 2026:</strong> Abstract accepted for both Poster and Oral presentation at <a href="https://www.humanbrainmapping.org/OHBM2026/">OHBM 2026</a> (Bordeaux, France, June 14–18); oral talk in the "Modeling and Analysis of Multimodal Data" session on "Transferable and Conditional Norms: Profiling Cortico-Subcortical Individual-level Variation"</li>
 <li><strong>March 2026:</strong> Co-authored paper "<a href="https://doi.org/10.64898/2026.03.06.710057">A normative reference for large-scale human brain dynamics across the lifespan</a>" submitted to <em>Nature Neuroscience</em></li>
-<li><strong>February 2026:</strong> Co-led two-day hands-on workshop on normative modeling at Friedrich-Schiller-University Jena, presenting custom-developed GAMLSS Python package (<a href="https://nbviewer.org/github/nsharma3150/nsharma3150.github.io/blob/master/files/Normative_Modeling_Tutorial_8th_Feb_2026_Jena.ipynb">tutorial notebook</a>)</li>
+<li><strong>February 2026:</strong> Co-led two-day hands-on workshop on normative modeling at Friedrich Schiller University Jena, presenting the Python package that became NormGAMLSS (<a href="https://nbviewer.org/github/nsharma3150/nsharma3150.github.io/blob/master/files/Normative_Modeling_Tutorial_8th_Feb_2026_Jena.ipynb">tutorial notebook</a>)</li>
 <li><strong>January 2026:</strong> Extended benchmarking work (<a href="https://arxiv.org/abs/2506.07658">preprint</a>) submitted to TMLR</li>
 <li><strong>December 2025:</strong> Abstract submitted to OHBM 2026 on normative modeling for neuroimaging</li>
 <li><strong>August 2025:</strong> Began collaborating with PhD student Jijia Xing on extending the benchmarking framework to medical and mental health domains</li>
-<li><strong>June 2025:</strong> New preprint released: "<a href="https://arxiv.org/abs/2506.07658">Beyond Benchmarks: A Novel Framework for Domain-Specific LLM Evaluation and Knowledge Mapping</a>" on arXiv</li>
+<li><strong>June 2025:</strong> New preprint released: "<a href="https://arxiv.org/abs/2506.07658">Beyond Benchmarks: A Novel Framework for Domain-Specific LLM Evaluation and Knowledge Mapping</a>" on arXiv (now titled "From Raw Corpora to Domain Benchmarks")</li>
 <li><strong>April 2025:</strong> Paper "<a href="https://openreview.net/forum?id=aKjJoEVKgO">Investigating Continual Pretraining in Large Language Models</a>" accepted at TMLR</li>
-<li><strong>April 2025:</strong> Started Research Associate position at University of Tübingen under <a href="https://thomaswolfers.com/">Dr. Thomas Wolfers</a> and <a href="https://cagatayyildiz.github.io/">Dr. Çağatay Yıldız</a></li>
+<li><strong>April 2025:</strong> Started Research Associate position at University of Tübingen under <a href="https://thomaswolfers.com/">Prof. Thomas Wolfers</a> and <a href="https://cagatayyildiz.github.io/">Dr. Çağatay Yıldız</a></li>
 <li><strong>March 2025:</strong> Received Master's degree in Neural Information Processing (grade: 1.17, where 1.0 is the highest), University of Tübingen; thesis: "Mechanistic Understanding of Factual Knowledge in LLMs" at <a href="https://bethgelab.org/">Bethge Lab</a></li>
 <li><strong>2024:</strong> Awarded Deutschlandstipendium scholarship for outstanding academic achievements</li>
 <li><strong>November 2023:</strong> Best Presentation Award for essay rotation "Large Language Models and Psychotherapy: Bridging the Gap with Mechanistic Interpretability" from Graduate Training Centre of Neuroscience, Tübingen</li>
-<li><strong>2022:</strong> Graduated with Department Gold Medal and Best Bachelor Thesis Award, Physics Department, Indian Institute of Technology Roorkee</li>
+<li><strong>2023:</strong> Received the Department Gold Medal and Best Bachelor Thesis Award, Physics Department, Indian Institute of Technology Roorkee</li>
+<li><strong>2022:</strong> Completed Bachelor's degree in Engineering Physics, Indian Institute of Technology Roorkee</li>
 </ul>
 </div>
 
@@ -62,7 +64,7 @@ Following Richard Feynman's principle "What I cannot create, I do not understand
 ## 🔬 Key Contributions
 
 - **Domain-Specific Evaluation**: Created deterministic pipelines for contamination-free LLM evaluation using large-scale datasets (arXiv: 1.56M documents, M2D2: 8.5B tokens); identified MCQ completion as a format-sensitive failure mode that shifts accuracy by several points depending on prompt phrasing alone
-- **Continual Learning**: Investigated how model size affects knowledge acquisition and retention during continual pretraining across diverse domains (TMLR, 55+ citations)
+- **Continual Learning**: Investigated how model size affects knowledge acquisition and retention during continual pretraining across diverse domains (TMLR, 85+ citations)
 - **Activation Engineering**: Showed that the best component to steer depends on the axis: MLP output gives a 45% mean rank improvement on factual axes with global token injection, while attention output gives the largest average gain for toxicity (manuscript in revision)
 - **Normative Modeling Software**: Built and released [NormGAMLSS](https://github.com/NormGAMLSS/NormGAMLSS), a Python package for normative modeling with GAMLSS, including transfer of a trained model to new sites
 - **Layer-wise Knowledge Representation**: Revealed that initial-to-mid layers are primarily responsible for attribute extraction while later layers focus on next token prediction, with implications for targeted fine-tuning and catastrophic forgetting mitigation

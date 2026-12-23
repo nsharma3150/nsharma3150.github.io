@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Nitin's Homepage"
 title_separator          : "-"
 name                     : &name "Nitin Sharma"
-description              : &description "personal description"
+description              : &description "Nitin Sharma, PhD researcher at the University of Jena, working on interpretability and evaluation of large language models"
 url                      : https://nsharma3150.github.io # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "nsharma3150/nsharma3150.github.io"

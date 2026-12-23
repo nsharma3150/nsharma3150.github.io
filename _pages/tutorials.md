@@ -56,7 +56,7 @@ author_profile: true
 
   <a class="tutorial-card" href="https://nbviewer.org/github/nsharma3150/nsharma3150.github.io/blob/master/files/Normative_Modeling_Tutorial_8th_Feb_2026_Jena.ipynb" target="_blank">
     <h3>🧠 Normative Modeling Tutorial</h3>
-    <p>Hands-on workshop taught at Friedrich-Schiller-University Jena (Feb 2026). Covers why ML fails for brain data, Z-scores, GAMLSS, centile curves, and patient detection.</p>
+    <p>Hands-on workshop taught at Friedrich Schiller University Jena (Feb 2026). Covers why ML fails for brain data, Z-scores, GAMLSS, centile curves, and patient detection.</p>
     <div class="tags">
       <span class="tag">Neuroimaging</span>
       <span class="tag">GAMLSS</span>
